@@ -4,34 +4,38 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 
 const projects = [
-    {
-        title: "Solid Starters",
-        category: "Low-Code Platform",
-        description: "A proprietary low-code platform enabling creation of CMS-driven websites through GUI-based model and field creation.",
-        tech: "Next.js, Nest.js, MongoDB",
-        image: "/projects/solid-starters.png"
-    },
-    {
-        title: "Radix E-Commerce",
-        category: "Dynamic Platform",
-        description: "Complete e-commerce platform with dynamic CMS-driven product management and custom admin panels.",
-        tech: "React, Node.js, Microservices",
-        image: "/projects/radix.png"
-    },
-    {
-        title: "Bond Cancellation",
-        category: "Automation System",
-        description: "Business automation for import-export workflows, featuring multi-step processes and financial logic.",
-        tech: "React, Subscription Engine",
-        image: "/projects/bond-cancellation.png"
-    },
-    {
-        title: "Max Life - Mpro",
-        category: "Insurance Tech",
-        description: "Large-scale operations platform. Led two teams, migrated to microservices, and delivered 10+ major upgrades.",
-        tech: "Node.js, Microservices",
-        image: "/projects/max-life.png"
-    },
+  {
+    title: "URL Shortener",
+    category: "Web Application",
+    description:
+      "Web application built using Next.js that converts long URLs into short shareable links.",
+    tech: "Next.js, JavaScript",
+    image: "/projects/url-shortener-.png",
+  },
+  {
+    title: "Recipe App",
+    category: "React Application",
+    description:
+      "A React-based recipe browsing application with a clean and responsive interface.",
+    tech: "React JS, JavaScript",
+    image: "/projects/recipes-.png",
+  },
+  {
+    title: "Weather App",
+    category: "API Project",
+    description:
+      "Weather application that fetches real-time weather data using a public API.",
+    tech: "JavaScript, API, HTML, CSS",
+    image: "/projects/weather-app.png",
+  },
+  {
+    title: "Netflix Clone",
+    category: "Frontend Project",
+    description:
+      "Responsive Netflix-style UI built using HTML and CSS.",
+    tech: "HTML, CSS",
+    image: "/projects/netfix.png",
+  },
 ];
 
 export default function Projects() {
