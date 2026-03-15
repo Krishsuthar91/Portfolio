@@ -57,16 +57,16 @@ export default function Overlay({ scrollYProgress }: { scrollYProgress: MotionVa
     return (
         <>
             <Section
-                text="Rajesh Chityal."
-                subText="Senior Full Stack Developer"
+                text="Krish Kumar Suthar."
+                subText="Full Stack Developer"
                 align="center"
                 start={0.05}
                 end={0.2}
                 scrollYProgress={scrollYProgress}
             />
             <Section
-                text="5+ Years Experience."
-                subText="Specializing in React, Node.js, and Scalable Microservices."
+                text="Fresher."
+                subText="Specializing in HTML, CSS, and JavaScript."
                 align="left"
                 start={0.3}
                 end={0.45}

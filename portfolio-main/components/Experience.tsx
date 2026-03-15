@@ -3,30 +3,41 @@
 import { motion } from "framer-motion";
 
 const experiences = [
-    {
-        company: "Logic Loop",
-        role: "Full Stack Developer",
-        period: "Sep 2024 – Present",
-        description: "Built proprietary low-code platforms and e-commerce solutions. Extended Solid platform with automation modules for Bond Cancellation.",
-    },
-    {
-        company: "Neosoft",
-        role: "Full Stack Developer",
-        period: "June 2024 – Aug 2024",
-        description: "Developed Resume Builder using micro-frontend architecture. Integrated independent React micro-apps with Node.js backend.",
-    },
-    {
-        company: "Monocept (Max Life Insurance)",
-        role: "Senior Full Stack Developer",
-        period: "Oct 2021 – May 2024",
-        description: "Led development of Mpro insurance platform. Migrated modules to microservices and delivered critical operational features.",
-    },
-    {
-        company: "Ikshan",
-        role: "Full Stack Developer",
-        period: "Sep 2020 – Aug 2021",
-        description: "Built multiple client applications from scratch including Jibra and Green Aggregation. Designed UI and integrated full-stack authentication.",
-    },
+  {
+    company: "Dr NSAM First Grade College, Nitte",
+    role: "Computer Science Student",
+    period: "2022 - Present",
+    description:
+      "Started my Bachelor's degree in Computer Science and learned the fundamentals of programming and computer science concepts."
+  },
+  {
+    company: "Web Development Learning",
+    role: "Frontend Developer (Learning Phase)",
+    period: "2023",
+    description:
+      "Learned HTML, CSS, and JavaScript and built basic responsive websites and interactive web pages."
+  },
+  {
+    company: "Programming Practice",
+    role: "Programming Learner",
+    period: "2023 - 2024",
+    description:
+      "Practiced programming using C, C++, and Java. Developed small programs to improve problem-solving skills."
+  },
+  {
+    company: "Python Development",
+    role: "Python Learner",
+    period: "2024",
+    description:
+      "Started learning Python for automation and backend development. Built scripts and small projects."
+  },
+  {
+    company: "Full Stack Development",
+    role: "Aspiring Full Stack Developer",
+    period: "2025 - Present",
+    description:
+      "Building web applications and projects while improving frontend and backend development skills."
+  }
 ];
 
 export default function Experience() {
