@@ -23,8 +23,8 @@ export default function ScrollyCanvas({ frameCount = 75 }: { frameCount?: number
             for (let i = 0; i < frameCount; i++) {
                 const promise = new Promise<void>((resolve) => {
                     const img = new Image();
-                    const frameId = i.toString().padStart(4, "0");
-                    img.src = `/sequence/${frameId}.png`;
+                    const frameId = i.toString().padStart(2, "0");
+                    img.src = `/sequence/frame_${frameId}_delay-0.067s.png`;
                     img.onload = () => {
                         loadedImages[i] = img;
                         resolve();
